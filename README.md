@@ -196,6 +196,9 @@ Follow these steps to execute the project:
 
 ## 📁 Project Structure
 
+The repository is organized as follows:
+
+```text
 Data-Digger/
 │
 ├── Data_Digger.sql
@@ -203,7 +206,9 @@ Data-Digger/
 ├── README.md
 │
 └── Screenshots
+```
 
+**Note:** The above structure is an example. Actual filenames may differ depending on the files uploaded to the repository.
 ## 🎓 Learning Outcomes
 
 Through this project, I gained practical experience in:
