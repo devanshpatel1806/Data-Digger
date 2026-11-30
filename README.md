@@ -196,7 +196,6 @@ Follow these steps to execute the project:
 
 ## 📁 Project Structure
 
-```text
 Data-Digger/
 │
 ├── Data_Digger.sql
@@ -226,10 +225,5 @@ By developing this project, I gained hands-on experience in database creation, t
 
 This project strengthened my understanding of MySQL and provided practical knowledge of how databases can be used to organize and manage real-world business information.
 
----
-
-<p align="center">
-  <b>🔍 DATA DIGGER</b><br>
-  E-Commerce Store Database Management System<br><br>
   <i>Learning SQL Through Practical Implementation</i>
 </p>
